@@ -1,0 +1,9 @@
+{
+  "name": "IIITT Sports & Prothymos",
+  "short_name": "IIITT Sports",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08080A",
+  "theme_color": "#B91C1C",
+  "description": "Official IIIT Tiruchirappalli Sports & Prothymos Management Platform"
+}
